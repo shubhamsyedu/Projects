@@ -1,0 +1,1483 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="43">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="54" y="54" width="1782" height="936" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>GR by Movie 20192022.xlsx</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>GR by Movie 20192022.xlsx</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="1">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="79" y="103" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2019 Gross Revenue.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>2019 Gross Revenue.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Rank" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2019 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Movie" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2019 Gross Revenue.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Release Date" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2019 Gross Revenue.xlsx|||`Sheet1$`" type="Date" />
+                <Field name="Distributor" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2019 Gross Revenue.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Genre" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2019 Gross Revenue.xlsx|||`Sheet1$`" type="V_String" />
+                <Field name="Gross Revenue" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2019 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Tickets Sold" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2019 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="2">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="79" y="271" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2020 Gross Revenue.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>2020 Gross Revenue.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Rank" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2020 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Movie" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2020 Gross Revenue.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Release Date" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2020 Gross Revenue.xlsx|||`Sheet1$`" type="Date" />
+                <Field name="Distributor" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2020 Gross Revenue.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Genre" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2020 Gross Revenue.xlsx|||`Sheet1$`" type="V_String" />
+                <Field name="Gross Revenue" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2020 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Tickets Sold" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2020 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="3">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="79" y="438" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>2021 Gross Revenue.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Rank" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Release Date" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`" type="Date" />
+                <Field name="F3" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Distributor" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Genre" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`" type="V_String" />
+                <Field name="Gross Revenue" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Tickets Sold" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="movie title" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2021 Gross Revenue.xlsx|||`Sheet1$`" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="4">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="80" y="618" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2022 Gross Revenue.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>2022 Gross Revenue.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Rank" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2022 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Movie" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2022 Gross Revenue.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Release Date" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2022 Gross Revenue.xlsx|||`Sheet1$`" type="Date" />
+                <Field name="Distributor" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2022 Gross Revenue.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Genre" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2022 Gross Revenue.xlsx|||`Sheet1$`" type="V_String" />
+                <Field name="Gross Revenue" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2022 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Tickets Sold" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\2022 Gross Revenue.xlsx|||`Sheet1$`" type="Double" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="5">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="224" y="103" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>NOT ISNULL([Release Date]) AND [Release Date] != "" 
+AND NOT ISNULL([Distributor]) AND [Distributor] != ""</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>NOT ISNULL([Release Date]) AND [Release Date] != "" 
+AND NOT ISNULL([Distributor...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="9">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="464" y="354" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="10">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="656" y="355" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="Movie" action="GroupBy" rename="Movie" />
+                <SummarizeField field="Release Date" action="GroupBy" rename="Release Date" />
+                <SummarizeField field="Distributor" action="GroupBy" rename="Distributor" />
+                <SummarizeField field="Genre" action="GroupBy" rename="Genre" />
+                <SummarizeField field="Gross Revenue" action="Sum" rename="Sum_Gross_Revenue" />
+                <SummarizeField field="Tickets Sold" action="Sum" rename="Sum_Tickets_Sold" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="11">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="560" y="355" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Movie" selected="True" />
+                <SelectField field="Release Date" selected="True" />
+                <SelectField field="Distributor" selected="True" />
+                <SelectField field="Genre" selected="True" />
+                <SelectField field="Gross Revenue" selected="True" />
+                <SelectField field="Tickets Sold" selected="True" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="12">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="824" y="451" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Distributor" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Distributor Truncated" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Movie" selected="True" input="Left_" />
+                    <SelectField field="Left_Release Date" selected="True" input="Left_" />
+                    <SelectField field="Left_Distributor" selected="True" input="Left_" />
+                    <SelectField field="Left_Genre" selected="True" input="Left_" />
+                    <SelectField field="Left_Sum_Gross_Revenue" selected="True" input="Left_" />
+                    <SelectField field="Left_Sum_Tickets_Sold" selected="True" input="Left_" />
+                    <SelectField field="Right_Distributor Truncated" selected="True" input="Right_" />
+                    <SelectField field="Right_Distributor Full" selected="True" input="Right_" />
+                    <SelectField field="*Unknown" selected="False" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="13">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="80" y="859" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\Distributor LookUp Table.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Distributor LookUp Table.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Distributor Truncated" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\Distributor LookUp Table.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Distributor Full" size="255" source="File: C:\UTM Files\Y2S2\BUSINESS INTELLIGENCE\Projects\Dataset\Distributor LookUp Table.xlsx|||`Sheet1$`" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="14">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1040" y="439" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Movie" selected="True" />
+                <SelectField field="Release Date" selected="True" />
+                <SelectField field="Genre" selected="True" />
+                <SelectField field="Sum_Gross_Revenue" selected="True" />
+                <SelectField field="Sum_Tickets_Sold" selected="True" />
+                <SelectField field="Distributor Full" selected="True" rename="Distributor" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="15">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="1172" y="595" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="25">C:\Users\Julkar\OneDrive\Desktop\MasterList Movie Records.xlsx|||Sheet1</File>
+              <Passwords />
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <MipTenantId />
+                <PreserveFormat>False</PreserveFormat>
+                <MipSensitivity />
+                <UNCLocal>False</UNCLocal>
+                <SkipFieldNames>False</SkipFieldNames>
+                <SuppressBlankFile>False</SuppressBlankFile>
+                <OutputOption>Overwrite</OutputOption>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>MasterList Movie Records.xlsx
+Query=Sheet1</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+        <Node ToolID="16">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1184" y="319" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="Distributor" action="GroupBy" rename="Distributor" />
+                <SummarizeField field="Sum_Gross_Revenue" action="Sum" rename="Distributor_Total_Revenue" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="17">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="1352" y="451" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Distributor" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Distributor" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_Movie" selected="True" input="Left_" />
+                    <SelectField field="Left_Release Date" selected="True" input="Left_" />
+                    <SelectField field="Left_Genre" selected="True" input="Left_" />
+                    <SelectField field="Left_Sum_Gross_Revenue" selected="True" input="Left_" />
+                    <SelectField field="Left_Sum_Tickets_Sold" selected="True" input="Left_" />
+                    <SelectField field="Left_Distributor" selected="True" input="Left_" />
+                    <SelectField field="Right_Distributor" selected="True" rename="Right_Distributor" input="Right_" />
+                    <SelectField field="Right_Distributor_Total_Revenue" selected="True" input="Right_" />
+                    <SelectField field="*Unknown" selected="False" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="18">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1580" y="451" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="([Sum_Gross_Revenue] / [Distributor_Total_Revenue]) * 100&#xA;" field="Percentage_of_Distributor_by_Movie" size="8" type="Double" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Percentage_of_Distributor_by_Movie = ([Sum_Gross_Revenue] / [Distributor_Total_R...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="19">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="1724" y="547" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="25">C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||Sheet1</File>
+              <Passwords />
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <MipTenantId />
+                <PreserveFormat>False</PreserveFormat>
+                <MipSensitivity />
+                <UNCLocal>False</UNCLocal>
+                <SkipFieldNames>False</SkipFieldNames>
+                <SuppressBlankFile>False</SuppressBlankFile>
+                <OutputOption>Overwrite</OutputOption>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>GR by Movie 20192022.xlsx
+Query=Sheet1</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+        <Node ToolID="20">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="932" y="451" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression><![CDATA[NOT ISNULL([Movie]) AND [Movie] != ""
+]]></Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[NOT ISNULL([Movie]) AND [Movie] != ""
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="6">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="212" y="270" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>NOT ISNULL([Release Date]) AND [Release Date] != "" 
+AND NOT ISNULL([Distributor]) AND [Distributor] != ""</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>NOT ISNULL([Release Date]) AND [Release Date] != "" 
+AND NOT ISNULL([Distributor...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="7">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="224" y="438" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>NOT ISNULL([Release Date]) AND [Release Date] != "" 
+AND NOT ISNULL([Distributor]) AND [Distributor] != ""</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>NOT ISNULL([Release Date]) AND [Release Date] != "" 
+AND NOT ISNULL([Distributor...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="8">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="224" y="619" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>NOT ISNULL([Release Date]) AND [Release Date] != "" 
+AND NOT ISNULL([Distributor]) AND [Distributor] != ""</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>NOT ISNULL([Release Date]) AND [Release Date] != "" 
+AND NOT ISNULL([Distributor...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="47">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="54" y="1061" width="1199" height="241" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Top 20 Highest Percentage.PDF</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Top 20 Highest Percentage.PDF</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="36">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="79" y="1170" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>GR by Movie 20192022.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Movie" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Release Date" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Date" />
+                <Field name="Genre" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_String" />
+                <Field name="Sum_Gross_Revenue" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Sum_Tickets_Sold" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Distributor" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Right_Distributor" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Distributor_Total_Revenue" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Percentage_of_Distributor_by_Movie" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="37">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="236" y="1123" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="Sum_Gross_Revenue" action="Sum" rename="Total_Revenue_All_Movies" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="38">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+            <Position x="464" y="1171" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <CartesianMode>Error</CartesianMode>
+              <SelectConfiguration>
+                <Configuration outputConnection="Output">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Target_Movie" selected="True" input="Target_" />
+                    <SelectField field="Target_Release Date" selected="True" input="Target_" />
+                    <SelectField field="Target_Genre" selected="True" input="Target_" />
+                    <SelectField field="Target_Sum_Gross_Revenue" selected="True" input="Target_" />
+                    <SelectField field="Target_Sum_Tickets_Sold" selected="True" input="Target_" />
+                    <SelectField field="Target_Distributor" selected="True" input="Target_" />
+                    <SelectField field="Target_Right_Distributor" selected="True" input="Target_" />
+                    <SelectField field="Target_Distributor_Total_Revenue" selected="True" input="Target_" />
+                    <SelectField field="Target_Percentage_of_Distributor_by_Movie" selected="True" input="Target_" />
+                    <SelectField field="Source_Total_Revenue_All_Movies" selected="True" input="Source_" />
+                    <SelectField field="*Unknown" selected="False" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+        </Node>
+        <Node ToolID="39">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="560" y="1171" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Movie" selected="True" />
+                <SelectField field="Release Date" selected="True" />
+                <SelectField field="Genre" selected="True" />
+                <SelectField field="Distributor" selected="True" />
+                <SelectField field="Percentage_of_Distributor_by_Movie" selected="True" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="40">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="692" y="1171" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="Percentage_of_Distributor_by_Movie" order="Descending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Percentage_of_Distributor_by_Movie - Descending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="41">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+            <Position x="812" y="1171" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>First</Mode>
+              <N>20</N>
+              <GroupFields orderChanged="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>First 20 rows</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+        </Node>
+        <Node ToolID="42">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="944" y="1171" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="0">C:\Users\Julkar\OneDrive\Desktop\Top 20 Highest Percentage.csv</File>
+              <Passwords />
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <LineEndStyle>CRLF</LineEndStyle>
+                <Delimeter>,</Delimeter>
+                <ForceQuotes>False</ForceQuotes>
+                <HeaderRow>True</HeaderRow>
+                <CodePage>28591</CodePage>
+                <WriteBOM>True</WriteBOM>
+                <SuppressBlankFile>False</SuppressBlankFile>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Top 20 Highest Percentage.csv</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+        <Node ToolID="48">
+          <GuiSettings Plugin="ReportHeader">
+            <Position x="942" y="1110" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Value name="HeaderText">Alteryx Report</Value>
+              <Value name="OutputFormat">yyyy-MM-dd hh:mm:ss</Value>
+              <Value name="Language">English</Value>
+              <Value name="IncludeDate">True</Value>
+              <Value name="ImageFile">
+              </Value>
+              <Value name="OwnLogo">false</Value>
+              <Value name="IncludeImage">True</Value>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings Macro="ReportHeader\Supporting_Macros\RHEngine.yxmc" EngineDll="Macro" EngineDllEntryPoint="ReportHeader\Supporting_Macros\RHEngine.yxmc" />
+        </Node>
+        <Node ToolID="49">
+          <GuiSettings Plugin="PortfolioPluginsGui.ComposerTable.PortfolioComposerTable">
+            <Position x="1050" y="1110" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TableMode>Basic</TableMode>
+              <GroupingFields orderChanged="False" />
+              <Width>100%</Width>
+              <ShowHeader value="True" />
+              <ShowBarGraph value="False" />
+              <TableFields orderChanged="False">
+                <Field name="Movie" selected="True" Alignment="Left" />
+                <Field name="Release Date" selected="True" Alignment="Left" />
+                <Field name="Genre" selected="True" Alignment="Left" />
+                <Field name="Distributor" selected="True" Alignment="Left" />
+                <Field name="Percentage_of_Distributor_by_Movie" selected="True" Alignment="Right" />
+                <Field name="Header" selected="True" Alignment="Left" />
+                <Field name="*Unknown" selected="True" Alignment="Right" />
+              </TableFields>
+              <TableStyles>
+                <Style Name="Data" Font="Arial" Size="8" TextColor="#000000" BackColor="#ffffff" AltColor="#f0f0f0" RowGroup="1" />
+                <Style Name="Header" Font="Arial" Size="10" TextColor="#000000" BackColor="#dbdbdb" />
+                <Style Name="Borders" Width="1" DataColor="#000000" HeaderColor="#000000" RowBorder="None" BasicColBorder="Default (Use Per Column Setting)" />
+                <Style Name="Table" CellPadding="0" ColumnPadding="0" TableBorder="true" Width="1" BorderColor="#000000" />
+              </TableStyles>
+              <StyleRules />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Basic Table</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerTablePlugin" />
+        </Node>
+        <Node ToolID="50">
+          <GuiSettings Plugin="PortfolioPluginsGui.ComposerRender.PortfolioComposerRender">
+            <Position x="1170" y="1110" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFileType>pdf</TempFileType>
+              <BatchMode value="False" />
+              <DataField>Table</DataField>
+              <Separator>Continuous</Separator>
+              <EmbedDependencies value="False" />
+              <ShowHeader value="False" />
+              <ShowFooter value="False" />
+              <PdfCefOutput value="False" />
+              <PortraitMode value="True" />
+              <PaperType Width="612" Height="792" Left="36" Right="36" Top="36" Bottom="36" />
+              <DefaultStyles>
+                <Style Name="TextStyle" FontName="Arial" FontSize="14" Justify="Left" ForeColor="#000000" Locale="1033" />
+              </DefaultStyles>
+              <PNGResolution>1</PNGResolution>
+              <PNGLargerAction>squeeze</PNGLargerAction>
+              <PNGLargerThanPageChoice>warning</PNGLargerThanPageChoice>
+              <PNGTransparentBG value="False" />
+              <PNGBackColor value="#ffffff" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerRenderPlugin" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="44">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="55" y="1442" width="769" height="265" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Movie Tickets 
+Above Average. csv</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Movie Tickets 
+Above Average. csv</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="21">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="80" y="1507" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>GR by Movie 20192022.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Movie" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Release Date" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Date" />
+                <Field name="Genre" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_String" />
+                <Field name="Sum_Gross_Revenue" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Sum_Tickets_Sold" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Distributor" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Right_Distributor" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Distributor_Total_Revenue" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Percentage_of_Distributor_by_Movie" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="22">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="212" y="1507" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="Sum_Gross_Revenue" action="Avg" rename="Average_Tickets_Sold" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="24">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+            <Position x="368" y="1531" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <CartesianMode>Error</CartesianMode>
+              <SelectConfiguration>
+                <Configuration outputConnection="Output">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Target_Movie" selected="True" input="Target_" />
+                    <SelectField field="Target_Release Date" selected="True" input="Target_" />
+                    <SelectField field="Target_Genre" selected="True" input="Target_" />
+                    <SelectField field="Target_Sum_Gross_Revenue" selected="True" input="Target_" />
+                    <SelectField field="Target_Sum_Tickets_Sold" selected="True" input="Target_" />
+                    <SelectField field="Target_Distributor" selected="True" input="Target_" />
+                    <SelectField field="Target_Right_Distributor" selected="True" input="Target_" />
+                    <SelectField field="Target_Distributor_Total_Revenue" selected="True" input="Target_" />
+                    <SelectField field="Target_Percentage_of_Distributor_by_Movie" selected="True" input="Target_" />
+                    <SelectField field="Source_Average_Tickets_Sold" selected="True" input="Source_" />
+                    <SelectField field="*Unknown" selected="False" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+        </Node>
+        <Node ToolID="25">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="488" y="1531" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="IF [Sum_Tickets_Sold] &gt; [Average_Tickets_Sold] THEN 1 ELSE 0 ENDIF&#xA;" field="Above_Average_Tickets" size="8" type="Int64" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Above_Average_Tickets = IF [Sum_Tickets_Sold] &gt; [Average_Tickets_Sold] THEN 1 EL...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="26">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="596" y="1531" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>[Above_Average_Tickets] = 1</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Above_Average_Tickets] = 1</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="27">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="716" y="1519" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="0">C:\Users\Julkar\OneDrive\Desktop\Movie Tickets Above Average.csv</File>
+              <Passwords />
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <LineEndStyle>CRLF</LineEndStyle>
+                <Delimeter>,</Delimeter>
+                <ForceQuotes>False</ForceQuotes>
+                <HeaderRow>True</HeaderRow>
+                <CodePage>28591</CodePage>
+                <WriteBOM>True</WriteBOM>
+                <SuppressBlankFile>False</SuppressBlankFile>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Movie Tickets Above Average.csv</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="45">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="54" y="1806" width="551" height="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption><![CDATA[ Movie Revenue by Year.csv]]></Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText><![CDATA[ Movie Revenue by Year.csv]]></AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="28">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="79" y="1855" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>GR by Movie 20192022.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Movie" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Release Date" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Date" />
+                <Field name="Genre" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_String" />
+                <Field name="Sum_Gross_Revenue" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Sum_Tickets_Sold" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Distributor" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Right_Distributor" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Distributor_Total_Revenue" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Percentage_of_Distributor_by_Movie" source="File: C:\Users\Julkar\OneDrive\Desktop\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="29">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="200" y="1855" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="DateTimeYear([Release Date])&#xA;&#xA;&#xA;" field="Release_Year" size="4" type="Int32" enabled="true" />
+                <FormulaField expression="DateTimeMonth([Release Date])&#xA;" field="Release_Month" size="4" type="Int32" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Release_Year = DateTimeYear([Release Date])
+
+
+
+Release_Month = DateTimeMonth([Re...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="30">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="332" y="1855" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="Release_Year" action="GroupBy" rename="Release_Year" />
+                <SummarizeField field="Sum_Gross_Revenue" action="Sum" rename="Yearly_Revenue" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="31">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="488" y="1855" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="0">C:\Users\Julkar\OneDrive\Desktop\Movie Revenue by Year.csv</File>
+              <Passwords />
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <LineEndStyle>CRLF</LineEndStyle>
+                <Delimeter>,</Delimeter>
+                <ForceQuotes>False</ForceQuotes>
+                <HeaderRow>True</HeaderRow>
+                <CodePage>28591</CodePage>
+                <WriteBOM>True</WriteBOM>
+                <SuppressBlankFile>False</SuppressBlankFile>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Movie Revenue by Year.csv</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="46">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="67" y="2138" width="550" height="286" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption><![CDATA[ Movie 
+Revenue by Month.csv]]></Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText><![CDATA[ Movie 
+Revenue by Month.csv]]></AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="32">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+            <Position x="92" y="2203" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`</File>
+              <FormatSpecificOptions>
+                <FirstRowData>False</FirstRowData>
+                <ImportLine>1</ImportLine>
+              </FormatSpecificOptions>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>GR by Movie 20192022.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Movie" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Release Date" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Date" />
+                <Field name="Genre" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_String" />
+                <Field name="Sum_Gross_Revenue" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Sum_Tickets_Sold" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Distributor" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Right_Distributor" size="255" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="V_WString" />
+                <Field name="Distributor_Total_Revenue" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+                <Field name="Percentage_of_Distributor_by_Movie" source="File: C:\Users\Julkar\OneDrive\Desktop\BI Project 1 &amp; 2\GR by Movie 20192022.xlsx|||`Sheet1$`" type="Double" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+        </Node>
+        <Node ToolID="33">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="212" y="2203" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="DateTimeMonth([Release Date])&#xA;&#xA;&#xA;" field="Release_Month" size="4" type="Int32" enabled="true" />
+                <FormulaField expression="DateTimeMonth([Release Date])&#xA;" field="Release_Month" size="4" type="Int32" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Release_Month = DateTimeMonth([Release Date])
+
+
+
+Release_Month = DateTimeMonth([...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="34">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="344" y="2203" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="Release_Month" action="GroupBy" rename="Release_Month" />
+                <SummarizeField field="Sum_Gross_Revenue" action="Sum" rename="Monthly_Revenue" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="35">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+            <Position x="500" y="2203" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <File MaxRecords="" FileFormat="0">C:\Users\Julkar\OneDrive\Desktop\Movie Revenue by Month.csv</File>
+              <Passwords />
+              <Disable>False</Disable>
+              <FormatSpecificOptions>
+                <LineEndStyle>CRLF</LineEndStyle>
+                <Delimeter>,</Delimeter>
+                <ForceQuotes>False</ForceQuotes>
+                <HeaderRow>True</HeaderRow>
+                <CodePage>28591</CodePage>
+                <WriteBOM>True</WriteBOM>
+                <SuppressBlankFile>False</SuppressBlankFile>
+              </FormatSpecificOptions>
+              <MultiFile value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Movie Revenue by Month.csv</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+        </Node>
+      </ChildNodes>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="5" Connection="True" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="6" Connection="True" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="7" Connection="True" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection name="#4">
+      <Origin ToolID="8" Connection="True" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="12" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="12" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Join" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="17" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="17" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="17" Connection="Join" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="True" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="36" Connection="Output" />
+      <Destination ToolID="37" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="36" Connection="Output" />
+      <Destination ToolID="38" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="37" Connection="Output" />
+      <Destination ToolID="38" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="38" Connection="Output" />
+      <Destination ToolID="39" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="39" Connection="Output" />
+      <Destination ToolID="40" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="40" Connection="Output" />
+      <Destination ToolID="41" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="41" Connection="Output" />
+      <Destination ToolID="42" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="41" Connection="Output" />
+      <Destination ToolID="48" Connection="Report Layout" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="48" Connection="Output13" />
+      <Destination ToolID="49" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="49" Connection="Output" />
+      <Destination ToolID="50" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Output" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Output" />
+      <Destination ToolID="24" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="24" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="True" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="28" Connection="Output" />
+      <Destination ToolID="29" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="29" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="Output" />
+      <Destination ToolID="31" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="32" Connection="Output" />
+      <Destination ToolID="33" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="33" Connection="Output" />
+      <Destination ToolID="34" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="34" Connection="Output" />
+      <Destination ToolID="35" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>BI Project 1 and 2</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="0036a1ba-0996-4709-9ac1-b94a4d5a6874" />
+      <Telemetry>
+        <PreviousWorkflowId value="e325a455-645f-4481-bef9-94bf869825d6" />
+        <OriginWorkflowId value="e325a455-645f-4481-bef9-94bf869825d6" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
