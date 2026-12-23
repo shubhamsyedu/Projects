@@ -1,4 +1,4 @@
-# Tableau-sales-dashboard
+# Tableau Sales Performance Dashboard
 This project explores sales and profitability trends using Tableau Desktop. Based on the Sample Superstore dataset, the goal is to build an interactive dashboard that visualizes regional performance, category profitability, discount effects, and customer behavior. Users can dynamically explore key metrics across various dimensions.
 
 Dataset
