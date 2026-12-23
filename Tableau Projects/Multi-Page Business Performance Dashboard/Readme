@@ -4,6 +4,8 @@ Contex:
 - Shipping analysis
 - Returns and profitability
 
+Dashboard Link: https://public.tableau.com/app/profile/shubham.syedu/viz/Superstore-Sales-Analysis-Tableau-Dashboard_17980127223220/Dashboard1?publish=yes
+
 This project aims to create a holistic, multi-page Tableau dashboard for a deep-dive analysis of the Superstore sales data. The goal is to provide stakeholders with a comprehensive and interactive tool to monitor performance, identify trends, and make data-driven decisions. The dashboard is segmented into five key areas: a general Overview, and detailed dashboards for Product, Customer, Shipping, and Returns analysis.
 
 Steps Followed
