@@ -1,8 +1,9 @@
-Contex:
+Summary:
 - Product performance
 - Customer analysis
 - Shipping analysis
 - Returns and profitability
+
 
 Dashboard Link: https://public.tableau.com/app/profile/shubham.syedu/viz/Superstore-Sales-Analysis-Tableau-Dashboard_17980127223220/Dashboard1?publish=yes
 
