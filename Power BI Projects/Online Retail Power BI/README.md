@@ -2,7 +2,6 @@
 
 An end-to-end Power BI portfolio project that transforms 541,909 UK online-retail transaction lines into an interactive three-page dashboard for sales, returns, product performance, and customer behaviour.
 
-[Download the `.pbix` report — Power BI Desktop required](https://github.com/MengxiDai/online-retail-power-bi-dashboard/raw/refs/heads/main/powerbi/Online_Retail_Analytics.pbix)
 
 ## Project summary
 
